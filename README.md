@@ -8,7 +8,7 @@
 
 ### **Use Online (No Download Needed)**
 
-**[🌐 Open CipherLab Live](https://beingbhaktsharmaaaaaa3.github.io/Ceaser-Cypher-Encrypter/)**
+**[🌐 Open CipherLab Live](https://bhaktabsharma.github.io/Ceaser-Cypher-Encrypter/)**
 
 Click the link above to use the tool instantly in your browser — no installation, no downloads.
 
