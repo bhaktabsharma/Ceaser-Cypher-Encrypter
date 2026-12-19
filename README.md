@@ -55,7 +55,7 @@ No server. No npm. No Python. Just one `.html` file.
 - **Educational Reference** (history, algorithm, attack methods, CEH exam notes)
 - **Session History** (last 20 operations, reloadable)
 
-**Try it here:** [Live Demo](https://beingbhaktsharmaaaaaa3.github.io/Ceaser-Cypher-Encrypter/)
+**Try it here:** [Live Demo](https://bhaktabsharma.github.io/Ceaser-Cypher-Encrypter/)
 
 ---
 
@@ -382,7 +382,7 @@ Yes. The tool encrypts/decrypts all Latin alphabet characters regardless of lang
 Absolutely. The brute force + frequency analysis combo is the standard approach for classic cipher challenges in CTF competitions.
 
 **Can I share this tool with others?**
-Yes! Share the live link: **[https://beingbhaktsharmaaaaaa3.github.io/Ceaser-Cypher-Encrypter/](https://beingbhaktsharmaaaaaa3.github.io/Ceaser-Cypher-Encrypter/)**
+Yes! Share the live link: **[https://bhaktabsharma.github.io/Ceaser-Cypher-Encrypter/](https://bhaktabsharma.github.io/Ceaser-Cypher-Encrypter/)**
 
 No installation or downloads needed — they can use it instantly in their browser.
 
